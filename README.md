@@ -1,4 +1,4 @@
-# 🧪 Experimentación A/B: Optimización de Conversión y Revenue en eCommerce
+# 🧪 Experimentación A/B: Optimización de Conversión y Revenue (E-commerce-s9)
 
 > El objetivo de este proyecto es exhibir la **metodología de inferencia estadística, el diseño de experimentos A/B y el razonamiento analítico** utilizando Python (Pandas, SciPy, Statsmodels) para evaluar una nueva landing page y respaldar la decisión estratégica de negocio mediante datos.
 
